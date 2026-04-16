@@ -1,0 +1,48 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        table, th, td { 
+            border: 1px solid #000;
+        }
+
+        th, td {
+            padding: 4px; /*padding é uma propriedade que define o tamanho do espaço de separação*/
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <thead> <!--<thead> define os títulos das colunas da tabela-->
+            <tr> <!--<tr> cria uma linha-->
+                <th>Nome</th> <!--<th> cria uma coluna de título-->
+                <th>Idade</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>João</td> <!--<td> cria uma coluna de conteúdo-->
+                <td>18</td>
+                <td>joao@email.com</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>13</td>
+                <td>maria@email.com</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Total: 2</td> <!--O atributo colspan define o número de colunas que serão ocupadas pelo conteúdo dentro-->
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
